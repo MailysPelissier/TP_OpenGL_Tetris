@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/opengl.dir/camera.cpp.o"
+  "CMakeFiles/opengl.dir/camera.cpp.o.d"
+  "CMakeFiles/opengl.dir/controls.cpp.o"
+  "CMakeFiles/opengl.dir/controls.cpp.o.d"
+  "CMakeFiles/opengl.dir/cube.cpp.o"
+  "CMakeFiles/opengl.dir/cube.cpp.o.d"
+  "CMakeFiles/opengl.dir/forme.cpp.o"
+  "CMakeFiles/opengl.dir/forme.cpp.o.d"
+  "CMakeFiles/opengl.dir/game.cpp.o"
+  "CMakeFiles/opengl.dir/game.cpp.o.d"
+  "CMakeFiles/opengl.dir/main.cpp.o"
+  "CMakeFiles/opengl.dir/main.cpp.o.d"
+  "CMakeFiles/opengl.dir/moveformcontrol.cpp.o"
+  "CMakeFiles/opengl.dir/moveformcontrol.cpp.o.d"
+  "CMakeFiles/opengl.dir/object.cpp.o"
+  "CMakeFiles/opengl.dir/object.cpp.o.d"
+  "CMakeFiles/opengl.dir/renderer.cpp.o"
+  "CMakeFiles/opengl.dir/renderer.cpp.o.d"
+  "CMakeFiles/opengl.dir/shader.cpp.o"
+  "CMakeFiles/opengl.dir/shader.cpp.o.d"
+  "CMakeFiles/opengl.dir/stb_image/stb_image.cpp.o"
+  "CMakeFiles/opengl.dir/stb_image/stb_image.cpp.o.d"
+  "CMakeFiles/opengl.dir/terrain.cpp.o"
+  "CMakeFiles/opengl.dir/terrain.cpp.o.d"
+  "CMakeFiles/opengl.dir/texture.cpp.o"
+  "CMakeFiles/opengl.dir/texture.cpp.o.d"
+  "CMakeFiles/opengl.dir/uvbuffer.cpp.o"
+  "CMakeFiles/opengl.dir/uvbuffer.cpp.o.d"
+  "CMakeFiles/opengl.dir/vertexarray.cpp.o"
+  "CMakeFiles/opengl.dir/vertexarray.cpp.o.d"
+  "CMakeFiles/opengl.dir/vertexbuffer.cpp.o"
+  "CMakeFiles/opengl.dir/vertexbuffer.cpp.o.d"
+  "opengl"
+  "opengl.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/opengl.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
